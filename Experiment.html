@@ -1,346 +1,103 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <title>JavaScript Lab Practical</title>
-  <style>
-    body {
-      font-family: 'Times New Roman', Times, serif;
-      background-color: #f0f0f0;
-      padding: 20px;
-    }
+console.log("----- CONDITIONAL STATEMENTS -----");
 
-    h1 {
-      text-align: center;
-      color: #333;
-    }
+let number = -5;
 
-    h2 {
-      color: #444;
-      margin-top: 30px;
-    }
-
-    .box {
-      background-color: white;
-      border: 1px solid #ccc;
-      border-radius: 8px;
-      padding: 15px;
-      margin-bottom: 20px;
-    }
-
-    .box h3 {
-      margin-top: 0;
-      color: #555;
-    }
-
-    pre {
-      background-color: #eee;
-      padding: 10px;
-      border-radius: 5px;
-      font-size: 14px;
-    }
-
-    .output {
-      background-color: #d4edda;
-      border: 1px solid #1270c7;
-      border-radius: 5px;
-      padding: 10px;
-      margin-top: 10px;
-      font-family: 'Times New Roman', Times, serif;
-      white-space: pre-line;
-    }
-  </style>
-</head>
-<body>
-
-<h1>JavaScript Program</h1>
-
-<!-- ========== SECTION A ========== -->
-<h2>A) Conditional Statements</h2>
-
-<div class="box">
-  <h3>1. if - else</h3>
-  <pre>
-let marks = 72;
-
-if (marks >= 60) {
-    document.write("Pass");
+if (number > 0) {
+    console.log("The number is positive");
 } else {
-    document.write("Fail");
+    console.log("The number is negative");
 }
-  </pre>
-  <div class="output" id="out1"></div>
-</div>
 
-<div class="box">
-  <h3>2. else - if (Ladder)</h3>
-  <pre>
-let marks = 72;
+let score = 85;
 
-if (marks >= 90) {
-    document.write("Grade A");
-} else if (marks >= 75) {
-    document.write("Grade B");
-} else if (marks >= 60) {
-    document.write("Grade C");
+if (score >= 90) {
+    console.log("Grade: A");
+} else if (score >= 60) {
+    console.log("Grade: B");
 } else {
-    document.write("Grade F");
+    console.log("Grade: C");
 }
-  </pre>
-  <div class="output" id="out2"></div>
-</div>
 
-<div class="box">
-  <h3>3. switch Statement</h3>
-  <pre>
-let day = 3;
+let day = 2;
 
 switch (day) {
     case 1:
-        document.write("Monday");
+        console.log("Monday");
         break;
     case 2:
-        document.write("Tuesday");
+        console.log("Tuesday");
         break;
     case 3:
-        document.write("Wednesday");
+        console.log("Wednesday");
         break;
     case 4:
-        document.write("Thursday");
+        console.log("Thursday");
         break;
     case 5:
-        document.write("Friday");
+        console.log("Friday");
         break;
     default:
-        document.write("Weekend");
+        console.log("Weekend");
 }
-  </pre>
-  <div class="output" id="out3"></div>
-</div>
 
-<!-- ========== SECTION B ========== -->
-<h2>B) Loops</h2>
 
-<div class="box">
-  <h3>1. for Loop</h3>
-  <pre>
+console.log("----- LOOPS -----");
+
 for (let i = 1; i <= 5; i++) {
-    document.write("Number: " + i);
+    console.log("For Loop:", i);
 }
-  </pre>
-  <div class="output" id="out4"></div>
-</div>
 
-<div class="box">
-  <h3>2. while Loop</h3>
-  <pre>
 let i = 1;
-let sum = 0;
-
 while (i <= 5) {
-    sum = sum + i;
+    console.log("While Loop:", i);
     i++;
 }
 
-document.write("Sum = " + sum);
-  </pre>
-  <div class="output" id="out5"></div>
-</div>
-
-<div class="box">
-  <h3>3. do - while Loop</h3>
-  <pre>
-let i = 1;
-
+let j = 1;
 do {
-    document.write("i = " + i);
-    i++;
-} while (i <= 5);
-  </pre>
-  <div class="output" id="out6"></div>
-</div>
+    console.log("Do-While Loop:", j);
+    j++;
+} while (j <= 5);
 
-<div class="box">
-  <h3>4. break Statement</h3>
-  <pre>
-for (let i = 1; i <= 10; i++) {
-    if (i == 6) {
+for (let k = 1; k <= 10; k++) {
+    if (k === 6) {
         break;
     }
-    document.write("i = " + i);
+    console.log("Break Example:", k);
 }
-  </pre>
-  <div class="output" id="out7"></div>
-</div>
 
-<!-- ========== SECTION C ========== -->
-<h2>C) Sets and Maps</h2>
 
-<div class="box">
-  <h3>1. Set</h3>
-  <pre>
+console.log("----- SET -----");
+
 let mySet = new Set();
-
 mySet.add(10);
 mySet.add(20);
-mySet.add(30);
-mySet.add(20);
+mySet.add(10);
+console.log(mySet);
 
-document.write("Size: " + mySet.size);
-document.write("Has 20: " + mySet.has(20));
 
-mySet.forEach(function(value) {
-    document.write(value);
-});
-  </pre>
-  <div class="output" id="out8"></div>
-</div>
+console.log("----- MAP -----");
 
-<div class="box">
-  <h3>2. Map</h3>
-  <pre>
 let myMap = new Map();
-
 myMap.set("name", "Roshan");
-myMap.set("age", 20);
-myMap.set("city", "Pune");
+myMap.set("age", 25);
+console.log(myMap);
 
-document.write("name: " + myMap.get("name"));
-document.write("age: " + myMap.get("age"));
-document.write("Size: " + myMap.size);
-  </pre>
-  <div class="output" id="out9"></div>
-</div>
 
-<!-- ========== SECTION D ========== -->
-<h2>D) typeof and Type Conversion</h2>
+console.log("----- TYPEOF -----");
 
-<div class="box">
-  <h3>1. typeof</h3>
-  <pre>
-let a = 10;
-let b = "Hello";
-let c = true;
-let d = undefined;
+console.log(typeof 10);
+console.log(typeof "Hello");
+console.log(typeof true);
+console.log(typeof null);
 
-document.write(typeof a);
-document.write(typeof b);
-document.write(typeof c);
-document.write(typeof d);
-  </pre>
-  <div class="output" id="out10"></div>
-</div>
 
-<div class="box">
-  <h3>2. Type Conversion</h3>
-  <pre>
-let str = "50";
-let num = Number(str);
-document.write(num + 10);
+console.log("----- TYPE CONVERSION -----");
 
-let n = 100;
-let s = String(n);
-document.write(s + " is a " + typeof s);
+let num = Number("123");
+let str = String(456);
+let bool = Boolean(0);
 
-document.write(Boolean(0));
-document.write(Boolean("Hello"));
-  </pre>
-  <div class="output" id="out11"></div>
-</div>
-
-<script>
-  function show(id, text) {
-    document.getElementById(id).textContent += text + "\n";
-  }
-
-  let marks1 = 72;
-  if (marks1 >= 60) {
-    show("out1", "Pass");
-  } else {
-    show("out1", "Fail");
-  }
-
-  let marks2 = 72;
-  if (marks2 >= 90) {
-    show("out2", "Grade A");
-  } else if (marks2 >= 75) {
-    show("out2", "Grade B");
-  } else if (marks2 >= 60) {
-    show("out2", "Grade C");
-  } else {
-    show("out2", "Grade F");
-  }
-
-  let day = 3;
-  switch (day) {
-    case 1: show("out3", "Monday");    break;
-    case 2: show("out3", "Tuesday");   break;
-    case 3: show("out3", "Wednesday"); break;
-    case 4: show("out3", "Thursday");  break;
-    case 5: show("out3", "Friday");    break;
-    default: show("out3", "Weekend");
-  }
-
-  for (let i = 1; i <= 5; i++) {
-    show("out4", "Number: " + i);
-  }
-
-  let i5 = 1;
-  let sum = 0;
-  while (i5 <= 5) {
-    sum = sum + i5;
-    i5++;
-  }
-  show("out5", "Sum = " + sum);
-
-  let i6 = 1;
-  do {
-    show("out6", "i = " + i6);
-    i6++;
-  } while (i6 <= 5);
-
-  for (let i = 1; i <= 10; i++) {
-    if (i == 6) break;
-    show("out7", "i = " + i);
-  }
-
-  let mySet = new Set();
-  mySet.add(10);
-  mySet.add(20);
-  mySet.add(30);
-  mySet.add(20);
-  show("out8", "Size: " + mySet.size);
-  show("out8", "Has 20: " + mySet.has(20));
-  mySet.forEach(function(value) {
-    show("out8", value);
-  });
-
-  let myMap = new Map();
-  myMap.set("name", "Roshan");
-  myMap.set("age", 20);
-  myMap.set("city", "Pune");
-  show("out9", "name: " + myMap.get("name"));
-  show("out9", "age: " + myMap.get("age"));
-  show("out9", "Size: " + myMap.size);
-
-  let a = 10;
-  let b = "Hello";
-  let c = true;
-  let d = undefined;
-  show("out10", typeof a);
-  show("out10", typeof b);
-  show("out10", typeof c);
-  show("out10", typeof d);
-
-  let str = "50";
-  let num = Number(str);
-  show("out11", num + 10);
-  let n = 100;
-  let s = String(n);
-  show("out11", s + " is a " + typeof s);
-  show("out11", Boolean(0));
-  show("out11", Boolean("Hello"));
-</script>
-
-</body>
-</html>
+console.log(num);
+console.log(str);
+console.log(bool);
